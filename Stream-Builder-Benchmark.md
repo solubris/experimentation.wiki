@@ -32,6 +32,18 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
+StreamBuilderBench.buildTheStream             20000             ARRAY_LIST  thrpt    3  4296.128 ± 165.601  ops/s
+StreamBuilderBench.buildTheStream             20000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  6982.237 ± 747.088  ops/s
+StreamBuilderBench.buildTheStream             20000         STREAM_BUILDER  thrpt    3  5268.078 ± 139.398  ops/s
+StreamBuilderBench.buildTheStream            200000             ARRAY_LIST  thrpt    3    80.684 ±  19.308  ops/s
+StreamBuilderBench.buildTheStream            200000  ARRAY_LIST_KNOWN_SIZE  thrpt    3    96.853 ±   5.537  ops/s
+StreamBuilderBench.buildTheStream            200000         STREAM_BUILDER  thrpt    3   187.373 ±  26.910  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt   20000             ARRAY_LIST  thrpt    3  2710.210 ± 121.561  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt   20000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  3972.618 ± 301.367  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt   20000         STREAM_BUILDER  thrpt    3  3074.363 ±  35.820  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  200000             ARRAY_LIST  thrpt    3    63.159 ±   5.180  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  200000  ARRAY_LIST_KNOWN_SIZE  thrpt    3    78.327 ±   6.744  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  200000         STREAM_BUILDER  thrpt    3   124.198 ±  22.223  ops/s
 ```
 
 This shows how much more efficient using a stream build is to build a stream of unknown size than using an array list.
