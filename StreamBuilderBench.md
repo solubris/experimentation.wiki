@@ -30,7 +30,7 @@ After creating the stream, it iterates the stream.  This is might show the effic
 
 StreamBuilderBench
 
-```bench::StreamBuilderBench.txt
+```bench::StreamBuilderBench
 ```
 
 This shows how much more efficient using a stream build is to build a stream of unknown size than using an array list.
