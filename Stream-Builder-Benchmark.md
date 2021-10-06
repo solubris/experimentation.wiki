@@ -23,8 +23,9 @@ After creating the stream, it iterates the stream.  This is might show the effic
 
 ### Strategies
 
-
-
+- ARRAY_LIST: unsized array list
+- ARRAY_LIST_KNOWN_SIZE: presized array list
+- STREAM_BUILDER: Stream.Builder
 
 ## Findings
 
