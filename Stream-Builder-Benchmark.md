@@ -32,13 +32,31 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-Benchmark                                    (size)             (strategy)   Mode  Cnt         Score        Error  Units
-StreamBuilderBench.buildTheStream                 3             ARRAY_LIST  thrpt    3  16271706.974 ± 340016.812  ops/s
-StreamBuilderBench.buildTheStream                 3  ARRAY_LIST_KNOWN_SIZE  thrpt    3  19065424.362 ± 495786.608  ops/s
-StreamBuilderBench.buildTheStream                 3         STREAM_BUILDER  thrpt    3  15860911.199 ± 398037.563  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt       3             ARRAY_LIST  thrpt    3  11477400.339 ± 379380.140  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt       3  ARRAY_LIST_KNOWN_SIZE  thrpt    3  12487845.596 ± 281832.036  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt       3         STREAM_BUILDER  thrpt    3  11107004.132 ± 674105.026  ops/s
+Benchmark                                      (size)             (strategy)   Mode  Cnt      Score      Error  Units
+StreamBuilderBench.buildTheStream               10000             ARRAY_LIST  thrpt    3   7533.796 ±  537.342  ops/s
+StreamBuilderBench.buildTheStream               10000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  16148.997 ± 1683.691  ops/s
+StreamBuilderBench.buildTheStream               10000         STREAM_BUILDER  thrpt    3   8674.894 ±  635.924  ops/s
+StreamBuilderBench.buildTheStream              100000             ARRAY_LIST  thrpt    3   1235.782 ±  201.829  ops/s
+StreamBuilderBench.buildTheStream              100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3   1535.566 ±  112.704  ops/s
+StreamBuilderBench.buildTheStream              100000         STREAM_BUILDER  thrpt    3   1555.314 ±  719.981  ops/s
+StreamBuilderBench.buildTheStream             1000000             ARRAY_LIST  thrpt    3     11.912 ±    1.272  ops/s
+StreamBuilderBench.buildTheStream             1000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3     21.466 ±    1.549  ops/s
+StreamBuilderBench.buildTheStream             1000000         STREAM_BUILDER  thrpt    3     23.004 ±    1.502  ops/s
+StreamBuilderBench.buildTheStream            10000000             ARRAY_LIST  thrpt    3      1.099 ±    0.449  ops/s
+StreamBuilderBench.buildTheStream            10000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3      1.652 ±    2.157  ops/s
+StreamBuilderBench.buildTheStream            10000000         STREAM_BUILDER  thrpt    3      1.803 ±    1.306  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt     10000             ARRAY_LIST  thrpt    3   7250.714 ±  101.519  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt     10000  ARRAY_LIST_KNOWN_SIZE  thrpt    3   8842.148 ± 1486.637  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt     10000         STREAM_BUILDER  thrpt    3   6255.098 ±  342.758  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt    100000             ARRAY_LIST  thrpt    3    704.972 ±   37.416  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt    100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3    800.948 ±   53.049  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt    100000         STREAM_BUILDER  thrpt    3    738.498 ±    2.891  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt   1000000             ARRAY_LIST  thrpt    3     10.240 ±    1.156  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt   1000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3     17.402 ±    1.706  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt   1000000         STREAM_BUILDER  thrpt    3     18.276 ±    8.163  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  10000000             ARRAY_LIST  thrpt    3      0.903 ±    0.788  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  10000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3      1.508 ±    2.166  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  10000000         STREAM_BUILDER  thrpt    3      1.487 ±    0.797  ops/s
 ```
 
 This shows how much more efficient using a stream build is to build a stream of unknown size than using an array list.
