@@ -94,7 +94,7 @@ From size=100000 up, STREAM_BUILDER is more efficient, in some case twice as eff
 
 ### ARRAY_LIST_KNOWN_SIZE vs STREAM_BUILDER
 
-These have a similar performance which proves that the array resizing is a cause of the inefficiency.
+These have a similar performance which proves that the array resizing is a significant cause of inefficiency.
 
 Notes:
 - size=10000 is twice as efficient, perhaps there is some compiler optimisations happening for smaller sizes
