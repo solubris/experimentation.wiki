@@ -101,4 +101,9 @@ Notes:
 - sometimes the STREAM_BUILDER is more efficient which is surprising, this requires further investigation
 - ARRAY_LIST_KNOWN_SIZE can't be used where the size is unknown, like reading from an external source
 
+### buildTheStream vs buildTheStreamAndCountIt
+
+buildTheStreamAndCountIt shows that the efficiency of the STREAM_BUILDER is not quite as great over the ARRAY_LIST strategy.
+This means there is a small overhead to the less efficient iteration in the STREAM_BUILDER.  However, this overhead doesn't seem to be enough to decide on which approach is more efficient.
+
 ## Conclusions
