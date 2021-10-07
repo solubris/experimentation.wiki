@@ -54,7 +54,7 @@ After creating the stream, it iterates the stream.  This is might show the effic
     }
 ```
 
-## Findings
+## Results
 
 StreamBuilderBench
 
@@ -86,8 +86,19 @@ StreamBuilderBench.buildTheStreamAndCountIt  10000000  ARRAY_LIST_KNOWN_SIZE  th
 StreamBuilderBench.buildTheStreamAndCountIt  10000000         STREAM_BUILDER  thrpt    3      1.487 ±    0.797  ops/s
 ```
 
-This shows how much more efficient using a stream build is to build a stream of unknown size than using an array list.
-The ARRAY_LIST_KNOWN_SIZE strategy shows what happens if the array list of a known size.
-This demonstrates that the array resizing is the only thing making the array list slower.
-The buildTheStreamAndCountIt benchmark shows that the array list is more efficient for iteration.
-However, the stream builder is still more efficient overall.
+## Discussion
+
+### ARRAY_LIST vs STREAM_BUILDER
+
+From size=100000 up, STREAM_BUILDER is more efficient, in some case twice as efficient
+
+### ARRAY_LIST_KNOWN_SIZE vs STREAM_BUILDER
+
+These have a similar performance which proves that the array resizing is a cause of the inefficiency.
+
+Notes:
+- size=10000 is twice as efficient, perhaps there is some compiler optimisations happening for smaller sizes
+- sometimes the STREAM_BUILDER is more efficient which is surprising, this requires further investigation
+- ARRAY_LIST_KNOWN_SIZE can't be used where the size is unknown, like reading from an external source
+
+## Conclusions
