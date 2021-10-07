@@ -24,6 +24,15 @@ After creating the stream, it iterates the stream.  This is might show the effic
 ### Strategies
 
 - ARRAY_LIST: unsized array list
+```java
+   Stream<Long> arrayListStream(int size) {
+        List<Long> buffer = new ArrayList<>();
+        for (long i = 0; i < size; i++) {
+            buffer.add(i);
+        }
+        return buffer.stream();
+    }
+```
 - ARRAY_LIST_KNOWN_SIZE: presized array list
 - STREAM_BUILDER: Stream.Builder
 
