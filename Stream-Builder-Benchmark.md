@@ -59,55 +59,13 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-Benchmark                                      (size)             (strategy)   Mode  Cnt         Score         Error  Units
-StreamBuilderBench.buildTheStream                   1             ARRAY_LIST  thrpt    3  16587443.325 ± 1997872.093  ops/s
-StreamBuilderBench.buildTheStream                   1  ARRAY_LIST_KNOWN_SIZE  thrpt    3  19043803.137 ± 1425481.103  ops/s
-StreamBuilderBench.buildTheStream                   1         STREAM_BUILDER  thrpt    3  23216328.210 ± 2281627.625  ops/s
-StreamBuilderBench.buildTheStream                  10             ARRAY_LIST  thrpt    3   8761377.446 ± 1057418.158  ops/s
-StreamBuilderBench.buildTheStream                  10  ARRAY_LIST_KNOWN_SIZE  thrpt    3   8938693.456 ±  764546.644  ops/s
-StreamBuilderBench.buildTheStream                  10         STREAM_BUILDER  thrpt    3   8663212.037 ±  948759.954  ops/s
-StreamBuilderBench.buildTheStream                 100             ARRAY_LIST  thrpt    3   1140565.522 ±  125087.261  ops/s
-StreamBuilderBench.buildTheStream                 100  ARRAY_LIST_KNOWN_SIZE  thrpt    3   1474042.836 ±  157398.659  ops/s
-StreamBuilderBench.buildTheStream                 100         STREAM_BUILDER  thrpt    3    932174.521 ±   26070.196  ops/s
-StreamBuilderBench.buildTheStream                1000             ARRAY_LIST  thrpt    3    119491.474 ±    5266.896  ops/s
-StreamBuilderBench.buildTheStream                1000  ARRAY_LIST_KNOWN_SIZE  thrpt    3    134650.471 ±   19204.518  ops/s
-StreamBuilderBench.buildTheStream                1000         STREAM_BUILDER  thrpt    3     92774.360 ±    8314.532  ops/s
-StreamBuilderBench.buildTheStream               10000             ARRAY_LIST  thrpt    3     12097.057 ±     365.080  ops/s
-StreamBuilderBench.buildTheStream               10000  ARRAY_LIST_KNOWN_SIZE  thrpt    3     13783.036 ±    1224.030  ops/s
-StreamBuilderBench.buildTheStream               10000         STREAM_BUILDER  thrpt    3      9028.387 ±     871.438  ops/s
-StreamBuilderBench.buildTheStream              100000             ARRAY_LIST  thrpt    3      1098.400 ±     467.505  ops/s
-StreamBuilderBench.buildTheStream              100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3      1367.493 ±      49.724  ops/s
-StreamBuilderBench.buildTheStream              100000         STREAM_BUILDER  thrpt    3      1251.673 ±      74.864  ops/s
-StreamBuilderBench.buildTheStream             1000000             ARRAY_LIST  thrpt    3        10.976 ±       4.374  ops/s
-StreamBuilderBench.buildTheStream             1000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3        20.040 ±       3.721  ops/s
-StreamBuilderBench.buildTheStream             1000000         STREAM_BUILDER  thrpt    3        21.355 ±       3.440  ops/s
-StreamBuilderBench.buildTheStream            10000000             ARRAY_LIST  thrpt    3         1.173 ±       0.172  ops/s
-StreamBuilderBench.buildTheStream            10000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3         1.547 ±       3.676  ops/s
-StreamBuilderBench.buildTheStream            10000000         STREAM_BUILDER  thrpt    3         1.696 ±       0.977  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt         1             ARRAY_LIST  thrpt    3  11985072.951 ± 1713789.259  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt         1  ARRAY_LIST_KNOWN_SIZE  thrpt    3  13797227.204 ±  627374.604  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt         1         STREAM_BUILDER  thrpt    3  18558959.800 ± 1380914.831  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt        10             ARRAY_LIST  thrpt    3   5317030.242 ±  299315.694  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt        10  ARRAY_LIST_KNOWN_SIZE  thrpt    3   5317651.154 ±  502165.964  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt        10         STREAM_BUILDER  thrpt    3   4907208.854 ±  490931.542  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt       100             ARRAY_LIST  thrpt    3    664496.546 ±   53756.939  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt       100  ARRAY_LIST_KNOWN_SIZE  thrpt    3    752480.020 ±   58480.768  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt       100         STREAM_BUILDER  thrpt    3    619916.981 ±   20575.187  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt      1000             ARRAY_LIST  thrpt    3     72344.525 ±    8984.250  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt      1000  ARRAY_LIST_KNOWN_SIZE  thrpt    3     75350.915 ±    4287.343  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt      1000         STREAM_BUILDER  thrpt    3     63226.443 ±    8940.882  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt     10000             ARRAY_LIST  thrpt    3      5461.308 ±     301.252  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt     10000  ARRAY_LIST_KNOWN_SIZE  thrpt    3      8169.047 ±     841.356  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt     10000         STREAM_BUILDER  thrpt    3      6147.299 ±     729.821  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt    100000             ARRAY_LIST  thrpt    3       663.827 ±       6.989  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt    100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3       713.587 ±      10.934  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt    100000         STREAM_BUILDER  thrpt    3       590.030 ±      84.453  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt   1000000             ARRAY_LIST  thrpt    3         9.139 ±       5.554  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt   1000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3        16.114 ±       1.096  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt   1000000         STREAM_BUILDER  thrpt    3        16.714 ±       1.248  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  10000000             ARRAY_LIST  thrpt    3         0.865 ±       1.009  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  10000000  ARRAY_LIST_KNOWN_SIZE  thrpt    3         1.375 ±       1.584  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  10000000         STREAM_BUILDER  thrpt    3         1.374 ±       0.137  ops/s
+Benchmark                                    (size)             (strategy)   Mode  Cnt     Score    Error  Units
+StreamBuilderBench.buildTheStream            100000             ARRAY_LIST  thrpt    3  1305.340 ± 16.491  ops/s
+StreamBuilderBench.buildTheStream            100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1561.137 ±  7.536  ops/s
+StreamBuilderBench.buildTheStream            100000         STREAM_BUILDER  thrpt    3  1459.194 ± 83.868  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000             ARRAY_LIST  thrpt    3   748.747 ± 10.542  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3   820.769 ± 19.994  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000         STREAM_BUILDER  thrpt    3   676.569 ± 23.015  ops/s
 ```
 
 ## Findings
