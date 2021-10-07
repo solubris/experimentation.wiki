@@ -86,7 +86,7 @@ StreamBuilderBench.buildTheStreamAndCountIt  10000000  ARRAY_LIST_KNOWN_SIZE  th
 StreamBuilderBench.buildTheStreamAndCountIt  10000000         STREAM_BUILDER  thrpt    3      1.487 ±    0.797  ops/s
 ```
 
-## Discussion
+## Findings
 
 ### ARRAY_LIST vs STREAM_BUILDER
 
@@ -105,5 +105,14 @@ Notes:
 
 buildTheStreamAndCountIt shows that the efficiency of the STREAM_BUILDER is not quite as great over the ARRAY_LIST strategy.
 This means there is a small overhead to the less efficient iteration in the STREAM_BUILDER.  However, this overhead doesn't seem to be enough to decide on which approach is more efficient.
+
+## Discussion
+
+Why is the STREAM_BUILDER more efficient than the ARRAY_LIST_KNOWN_SIZE in some cases?
+
+The arrayList stores the data as an Object[], so each get() needs to cast the value.
+Whereas Stream.Builder stores the data as an E[], so only needs to cast when creating the array.
+However, this would only affect buildTheStreamAndCountIt which is not the case.
+
 
 ## Conclusions
