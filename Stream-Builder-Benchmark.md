@@ -59,13 +59,13 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-Benchmark                                    (size)             (strategy)   Mode  Cnt     Score      Error  Units
-StreamBuilderBench.buildTheStream            100000             ARRAY_LIST  thrpt    3  1044.514 ±  526.100  ops/s
-StreamBuilderBench.buildTheStream            100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1547.655 ±  988.522  ops/s
-StreamBuilderBench.buildTheStream            100000         STREAM_BUILDER  thrpt    3  1284.110 ±   85.367  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000             ARRAY_LIST  thrpt    3  1011.804 ±   16.687  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1248.479 ± 1225.423  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000         STREAM_BUILDER  thrpt    3  1067.499 ±   41.836  ops/s
+Benchmark                                    (size)             (strategy)   Mode  Cnt     Score     Error  Units
+StreamBuilderBench.buildTheStream            100000             ARRAY_LIST  thrpt    3  1031.087 ± 327.940  ops/s
+StreamBuilderBench.buildTheStream            100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1259.237 ± 779.667  ops/s
+StreamBuilderBench.buildTheStream            100000         STREAM_BUILDER  thrpt    3  1393.691 ± 346.882  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000             ARRAY_LIST  thrpt    3   882.864 ± 208.860  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1007.433 ± 412.395  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000         STREAM_BUILDER  thrpt    3   811.874 ± 238.401  ops/s
 ```
 
 ## Findings
