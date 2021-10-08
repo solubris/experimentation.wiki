@@ -59,19 +59,19 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-Benchmark                                    (size)          (strategy)   Mode  Cnt     Score   Error  Units
-StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1558.359          ops/s
-StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       2430.873          ops/s
-StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       1913.791          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1336.068          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1747.675          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1587.956          ops/s
-StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1203.274          ops/s
-StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       1867.252          ops/s
-StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       2440.866          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1355.724          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1595.045          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1407.476          ops/s
+JDK.11 Benchmark                                    (size)          (strategy)   Mode  Cnt     Score   Error  Units
+JDK.11 StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1561.836          ops/s
+JDK.11 StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       2485.697          ops/s
+JDK.11 StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       1781.040          ops/s
+JDK.11 StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1330.108          ops/s
+JDK.11 StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1758.876          ops/s
+JDK.11 StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1454.465          ops/s
+JDK.8 StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1324.144          ops/s
+JDK.8 StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       1907.277          ops/s
+JDK.8 StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       1764.587          ops/s
+JDK.8 StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1311.856          ops/s
+JDK.8 StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1567.702          ops/s
+JDK.8 StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1525.572          ops/s
 ```
 
 ## Findings
