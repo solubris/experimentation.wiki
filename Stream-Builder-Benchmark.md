@@ -60,18 +60,18 @@ StreamBuilderBench
 
 ```bench::StreamBuilderBench
 Benchmark                                    (size)          (strategy)   Mode  Cnt     Score   Error  Units
-StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1395.506          ops/s
-StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       1957.916          ops/s
-StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       1160.057          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1206.774          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1658.199          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1651.021          ops/s
-StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1176.851          ops/s
-StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       1739.831          ops/s
-StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       1568.967          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1177.140          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1414.184          ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1418.841          ops/s
+StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1558.359          ops/s
+StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       2430.873          ops/s
+StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       1913.791          ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1336.068          ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1747.675          ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1587.956          ops/s
+StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt       1203.274          ops/s
+StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt       1867.252          ops/s
+StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt       2440.866          ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt       1355.724          ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt       1595.045          ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt       1407.476          ops/s
 ```
 
 ## Findings
