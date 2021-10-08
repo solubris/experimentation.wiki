@@ -60,12 +60,12 @@ StreamBuilderBench
 
 ```bench::StreamBuilderBench
 Benchmark                                    (size)             (strategy)   Mode  Cnt     Score     Error  Units
-StreamBuilderBench.buildTheStream            100000             ARRAY_LIST  thrpt    3   827.743 ± 116.543  ops/s
-StreamBuilderBench.buildTheStream            100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1099.256 ± 196.227  ops/s
-StreamBuilderBench.buildTheStream            100000         STREAM_BUILDER  thrpt    3   985.301 ±  24.768  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000             ARRAY_LIST  thrpt    3   713.109 ± 156.996  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3   826.973 ±  86.921  ops/s
-StreamBuilderBench.buildTheStreamAndCountIt  100000         STREAM_BUILDER  thrpt    3   796.782 ±  85.610  ops/s
+StreamBuilderBench.buildTheStream            100000             ARRAY_LIST  thrpt    3   939.798 ±  82.025  ops/s
+StreamBuilderBench.buildTheStream            100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3  1227.388 ± 271.231  ops/s
+StreamBuilderBench.buildTheStream            100000         STREAM_BUILDER  thrpt    3  1122.143 ±  93.687  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000             ARRAY_LIST  thrpt    3   776.780 ± 108.313  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000  ARRAY_LIST_KNOWN_SIZE  thrpt    3   885.972 ± 227.056  ops/s
+StreamBuilderBench.buildTheStreamAndCountIt  100000         STREAM_BUILDER  thrpt    3   831.679 ± 374.812  ops/s
 ```
 
 ## Findings
