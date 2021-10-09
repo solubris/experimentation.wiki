@@ -59,31 +59,13 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-JDK    Benchmark                                     (size)          (strategy)   Mode  Cnt   Score    Error  Units
-JDK.11 StreamBuilderBench.buildTheStream            1000000  UNSIZED_ARRAY_LIST  thrpt    3  65.389 ± 15.122  ops/s
-JDK.11 StreamBuilderBench.buildTheStream            1000000    SIZED_ARRAY_LIST  thrpt    3  72.710 ± 13.985  ops/s
-JDK.11 StreamBuilderBench.buildTheStream            1000000      STREAM_BUILDER  thrpt    3  89.485 ±  7.370  ops/s
-JDK.11 StreamBuilderBench.buildTheStreamAndCountIt  1000000  UNSIZED_ARRAY_LIST  thrpt    3  65.253 ± 18.107  ops/s
-JDK.11 StreamBuilderBench.buildTheStreamAndCountIt  1000000    SIZED_ARRAY_LIST  thrpt    3  67.822 ± 11.719  ops/s
-JDK.11 StreamBuilderBench.buildTheStreamAndCountIt  1000000      STREAM_BUILDER  thrpt    3  86.117 ± 13.114  ops/s
-JDK.16 StreamBuilderBench.buildTheStream            1000000  UNSIZED_ARRAY_LIST  thrpt    3  37.456 ±   6.357  ops/s
-JDK.16 StreamBuilderBench.buildTheStream            1000000    SIZED_ARRAY_LIST  thrpt    3  70.195 ± 123.262  ops/s
-JDK.16 StreamBuilderBench.buildTheStream            1000000      STREAM_BUILDER  thrpt    3  61.947 ±  28.381  ops/s
-JDK.16 StreamBuilderBench.buildTheStreamAndCountIt  1000000  UNSIZED_ARRAY_LIST  thrpt    3  35.463 ±   9.368  ops/s
-JDK.16 StreamBuilderBench.buildTheStreamAndCountIt  1000000    SIZED_ARRAY_LIST  thrpt    3  67.097 ± 137.481  ops/s
-JDK.16 StreamBuilderBench.buildTheStreamAndCountIt  1000000      STREAM_BUILDER  thrpt    3  59.535 ±  13.630  ops/s
-JDK.17 StreamBuilderBench.buildTheStream            1000000  UNSIZED_ARRAY_LIST  thrpt    3  43.258 ± 10.493  ops/s
-JDK.17 StreamBuilderBench.buildTheStream            1000000    SIZED_ARRAY_LIST  thrpt    3  80.648 ± 11.403  ops/s
-JDK.17 StreamBuilderBench.buildTheStream            1000000      STREAM_BUILDER  thrpt    3  70.241 ± 13.335  ops/s
-JDK.17 StreamBuilderBench.buildTheStreamAndCountIt  1000000  UNSIZED_ARRAY_LIST  thrpt    3  25.686 ±  6.849  ops/s
-JDK.17 StreamBuilderBench.buildTheStreamAndCountIt  1000000    SIZED_ARRAY_LIST  thrpt    3  75.503 ±  7.262  ops/s
-JDK.17 StreamBuilderBench.buildTheStreamAndCountIt  1000000      STREAM_BUILDER  thrpt    3  65.194 ± 11.857  ops/s
-JDK.8  StreamBuilderBench.buildTheStream            1000000  UNSIZED_ARRAY_LIST  thrpt    3  101.967 ± 255.252  ops/s
-JDK.8  StreamBuilderBench.buildTheStream            1000000    SIZED_ARRAY_LIST  thrpt    3  115.275 ±  12.007  ops/s
-JDK.8  StreamBuilderBench.buildTheStream            1000000      STREAM_BUILDER  thrpt    3  136.121 ±  18.445  ops/s
-JDK.8  StreamBuilderBench.buildTheStreamAndCountIt  1000000  UNSIZED_ARRAY_LIST  thrpt    3  104.020 ±  86.916  ops/s
-JDK.8  StreamBuilderBench.buildTheStreamAndCountIt  1000000    SIZED_ARRAY_LIST  thrpt    3  114.304 ±  38.846  ops/s
-JDK.8  StreamBuilderBench.buildTheStreamAndCountIt  1000000      STREAM_BUILDER  thrpt    3  101.904 ±  31.550  ops/s
+JDK    Benchmark                                                           (size)          (strategy)   Mode  Cnt         Score        Error  Units
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            100000  UNSIZED_ARRAY_LIST  thrpt    3      1224.161 ±   2984.013  ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            100000    SIZED_ARRAY_LIST  thrpt    3      1652.288 ±    621.099  ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            100000      STREAM_BUILDER  thrpt    3      1597.685 ±    867.105  ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  100000  UNSIZED_ARRAY_LIST  thrpt    3      1384.251 ±    302.476  ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  100000    SIZED_ARRAY_LIST  thrpt    3      1491.360 ±   1143.049  ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  100000      STREAM_BUILDER  thrpt    3      1426.284 ±     88.242  ops/s
 ```
 
 ## Findings
