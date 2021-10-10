@@ -59,13 +59,13 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-JDK    Benchmark                                                           (size)          (strategy)   Mode  Cnt         Score         Error  Units
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream             10000  UNSIZED_ARRAY_LIST  thrpt    3     12801.600 ±     611.775  ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream             10000    SIZED_ARRAY_LIST  thrpt    3     19063.880 ±     600.756  ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream             10000      STREAM_BUILDER  thrpt    3     17707.711 ±     962.086  ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt   10000  UNSIZED_ARRAY_LIST  thrpt    3     10152.951 ±     693.100  ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt   10000    SIZED_ARRAY_LIST  thrpt    3     17492.188 ±    1276.134  ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt   10000      STREAM_BUILDER  thrpt    3     11016.153 ±     251.586  ops/s
+JDK    Benchmark                                                             (size)          (strategy)   Mode  Cnt         Score   Error  Units
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            10000000  UNSIZED_ARRAY_LIST  thrpt              6.963          ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            10000000    SIZED_ARRAY_LIST  thrpt             12.142          ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            10000000      STREAM_BUILDER  thrpt             16.456          ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  10000000  UNSIZED_ARRAY_LIST  thrpt              6.713          ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  10000000    SIZED_ARRAY_LIST  thrpt              9.901          ops/s
+JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  10000000      STREAM_BUILDER  thrpt             12.374          ops/s
 ```
 
 ## Findings
