@@ -59,13 +59,7 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-JDK    Benchmark                                                             (size)          (strategy)   Mode  Cnt         Score   Error  Units
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            10000000  UNSIZED_ARRAY_LIST  thrpt              6.963          ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            10000000    SIZED_ARRAY_LIST  thrpt             12.142          ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStream            10000000      STREAM_BUILDER  thrpt             16.456          ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  10000000  UNSIZED_ARRAY_LIST  thrpt              6.713          ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  10000000    SIZED_ARRAY_LIST  thrpt              9.901          ops/s
-JDK.8  c.s.e.streams.building.StreamBuilderBench.buildTheStreamAndCountIt  10000000      STREAM_BUILDER  thrpt             12.374          ops/s
+JDK    Benchmark                       (strategy)   Mode  Cnt      Score     Error  Units
 ```
 
 ## Findings
