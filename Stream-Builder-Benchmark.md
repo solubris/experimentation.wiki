@@ -59,7 +59,7 @@ After creating the stream, it iterates the stream.  This is might show the effic
 StreamBuilderBench
 
 ```bench::StreamBuilderBench
-JDK    Benchmark                       (strategy)   Mode  Cnt     Score     Error  Units
+JDK    Benchmark                       (strategy)   Mode  Cnt      Score     Error  Units
 ```
 
 ## Findings
