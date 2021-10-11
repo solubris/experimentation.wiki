@@ -122,9 +122,17 @@ JDK.8  CloningBench.small   COPY_WITH_ALL_ARG_CONSTRUCTOR  thrpt   20  10164.006
 
 ## Findings
 
+- CLONE vs COPY_WITH_ALL_ARG_CONSTRUCTOR
+
+```bench::CloningBench.*(CLONE|COPY_WITH_ALL_ARG_CONSTRUCTOR)
+```
 
 ## Discussion
 
 
 
 ## Conclusions
+
+- Clone is only worth considering for medium to large objects (objects with 8+ fields)
+- Using an all arg constructor over single arg has little impact
+- Using a builder does have an impact especially for smaller objects
