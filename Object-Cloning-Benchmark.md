@@ -124,7 +124,7 @@ JDK.8  CloningBench.small   COPY_WITH_ALL_ARG_CONSTRUCTOR  thrpt   20  10164.006
 
 - CLONE vs COPY_WITH_ALL_ARG_CONSTRUCTOR
 
-```bench::CloningBench.*(CLONE|COPY_WITH_ALL_ARG_CONSTRUCTOR)
+```bench::CloningBench.*JDK.8.*(CLONE|COPY_WITH_ALL_ARG_CONSTRUCTOR)
 ```
 
 ## Discussion
