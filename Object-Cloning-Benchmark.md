@@ -122,9 +122,9 @@ JDK.8  CloningBench.small   COPY_WITH_ALL_ARG_CONSTRUCTOR  thrpt   15  7950.850 
 
 ## Findings
 
-- CLONE vs COPY_WITH_ALL_ARG_CONSTRUCTOR
+- CLONE vs CONSTRUCTOR_COPY_ALL_ARGS
 
-```bench::CloningBench
+```bench::JDK.*CloningBench.*(CLONE|COPY_WITH_ALL_ARG_CONSTRUCTOR)
 JDK    Benchmark                               (strategy)   Mode  Cnt     Score     Error  Units
 JDK.11 CloningBench.large                           CLONE  thrpt   15  3010.023 ±  62.470  ops/s
 JDK.11 CloningBench.large      COPY_WITH_BUILDER_ALL_ARGS  thrpt   15  2496.363 ±  43.638  ops/s
