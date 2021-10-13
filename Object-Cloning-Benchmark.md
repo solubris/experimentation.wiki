@@ -122,7 +122,9 @@ JDK.8  CloningBench.small   CONSTRUCTOR_COPY_ALL_ARGS  thrpt   15  1265.004 ± 4
 
 ## Findings
 
-- CLONE vs CONSTRUCTOR_COPY_ALL_ARGS
+### CLONE vs CONSTRUCTOR_COPY_ALL_ARGS
+
+CONSTRUCTOR_COPY_ALL_ARGS was chosen because it was the most efficient of the other strategies.
 
 ```bench::JDK.*CloningBench.*(CLONE|CONSTRUCTOR_COPY_ALL_ARGS)
 JDK    Benchmark                           (strategy)   Mode  Cnt     Score    Error  Units
@@ -152,12 +154,34 @@ JDK.8  CloningBench.small                       CLONE  thrpt   15  1191.441 ± 3
 JDK.8  CloningBench.small   CONSTRUCTOR_COPY_ALL_ARGS  thrpt   15  1265.004 ± 4.425  ops/s
 ```
 
+The above results show that in some cases the clone is significantly more efficient:
+- JDK 17, large
+- JDK 14, large
+
+And in all cases it is more efficient for large objects.
+
+For medium and small object clone can be less efficient but not significantly.
+Since clone is a non-standard approach and it is mostly useful for immutable objects, its not really worth using unless the object is large.
+And even than, it would need to be benchmarked to prove itself.
+
+### ALL_ARGS vs ONE_ARG
+
+
+```bench::JDK.*CloningBench.*(ALL_ARGS|ONE_ARG)
+```
+
+
 ## Discussion
 
 
 
 ## Conclusions
 
+The jdk seems to very good at optimising the code, so none of these strategies show a significant advantage.
+There might a case to use clone for large objects, but the scenario would need to be benchmarked to see if it indeed did help.
+
+Summary:
 - Clone is only worth considering for medium to large objects (objects with 8+ fields)
 - Using an all arg constructor over single arg has little impact
-- Using a builder does have an impact especially for smaller objects
+- Using a builder does have an impact especially for smaller objects, but it's not significant
+- Reusing the builder can make it slower, so it's not really worth considering (except where its reused locally or to minimise gc)
