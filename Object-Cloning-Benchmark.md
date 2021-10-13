@@ -33,11 +33,11 @@ Clones/copies a small object with 16 fields
 ### Strategies
 
 - CLONE
-- COPY_WITH_BUILDER_ALL_ARGS
-- COPY_WITH_BUILDER_CONSTRUCTOR
-- COPY_WITH_REUSABLE_BUILDER
-- COPY_WITH_COPY_CONSTRUCTOR
-- COPY_WITH_ALL_ARG_CONSTRUCTOR
+- CONSTRUCTOR_COPY_ALL_ARGS
+- CONSTRUCTOR_COPY_ONE_ARG
+- BUILDER_COPY_ALL_ARGS
+- BUILDER_COPY_ONE_ARG
+- BUILDER_COPY_WITH_REUSE
 
 
 ## Results
@@ -124,7 +124,7 @@ JDK.8  CloningBench.small       CONSTRUCTOR_COPY_ALL_ARGS  thrpt   15  1135.097 
 
 - CLONE vs CONSTRUCTOR_COPY_ALL_ARGS
 
-```bench::JDK.*CloningBench.*(CLONE|COPY_WITH_ALL_ARG_CONSTRUCTOR)
+```bench::JDK.*CloningBench.*(CLONE|CONSTRUCTOR_COPY_ALL_ARGS)
 JDK    Benchmark                               (strategy)   Mode  Cnt     Score    Error  Units
 JDK.11 CloningBench.large                           CLONE  thrpt   15   244.807 ± 14.579  ops/s
 JDK.11 CloningBench.medium                          CLONE  thrpt   15   685.448 ±  9.432  ops/s
